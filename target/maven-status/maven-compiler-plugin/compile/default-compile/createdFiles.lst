@@ -1,3 +1,5 @@
 com\example\DatabaseManager.class
+com\example\Amazon.class
+com\example\Contact.class
 com\example\App.class
 com\example\getDriver.class

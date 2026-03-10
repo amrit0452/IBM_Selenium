@@ -1,1 +1,3 @@
-com\example\AppTest.class
+com\example\AmazonTest.class
+com\example\ContactTest$creds.class
+com\example\ContactTest.class
